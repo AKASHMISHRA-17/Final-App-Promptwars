@@ -1,0 +1,44 @@
+{
+    "name": "Prompt Wars: Subway Surf",
+    "short_name": "PromptWars",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#202124",
+    "theme_color": "#4285F4",
+    "description": "AI-Powered 3D Endless Runner Game integrated with Google Gemini",
+    "orientation": "landscape",
+    "icons": [
+        {
+            "src": "https://www.gstatic.com/images/branding/product/2x/google_g_48dp.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "https://www.gstatic.com/images/branding/product/2x/google_g_48dp.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": [
+        "games",
+        "entertainment",
+        "ai"
+    ],
+    "screenshots": [],
+    "shortcuts": [
+        {
+            "name": "Start Game",
+            "short_name": "Play",
+            "description": "Jump straight into the game",
+            "url": "./index.html?action=play",
+            "icons": [
+                {
+                    "src": "https://www.gstatic.com/images/branding/product/2x/google_g_48dp.png",
+                    "sizes": "192x192"
+                }
+            ]
+        }
+    ]
+}

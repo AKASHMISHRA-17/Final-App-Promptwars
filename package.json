@@ -1,0 +1,47 @@
+{
+  "name": "prompt-wars-subway-surf",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-Powered 3D Endless Runner with Google Gemini integration",
+  "keywords": [
+    "game",
+    "3d",
+    "gemini-ai",
+    "google-cloud",
+    "threejs"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint . --ext .js",
+    "lint:fix": "eslint . --ext .js --fix",
+    "format": "prettier --write \"**/*.{js,css,html,md}\""
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "eslint": "^8.50.0",
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "firebase": "^10.7.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "*.js",
+      "!*.test.js",
+      "!coverage/**"
+    ]
+  }
+}
